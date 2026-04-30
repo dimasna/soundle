@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    background: #6ad4ff;
+}
+
+body {
+    min-height: 100%;
+    margin: 0;
+    background:
+        radial-gradient(
+            circle at 12% 10%,
+            rgba(255, 255, 255, 0.9),
+            transparent 8rem
+        ),
+        radial-gradient(
+            circle at 88% 5%,
+            rgba(255, 255, 255, 0.72),
+            transparent 9rem
+        ),
+        radial-gradient(
+            circle at 12% 95%,
+            rgba(22, 163, 74, 0.5),
+            transparent 13rem
+        ),
+        radial-gradient(
+            circle at 88% 95%,
+            rgba(34, 197, 94, 0.42),
+            transparent 14rem
+        ),
+        linear-gradient(180deg, #1eb7ff 0%, #7ddcff 47%, #e9fff5 100%);
+    color: #111827;
+    overflow-x: hidden;
+}
+
+body::before,
+body::after {
+    pointer-events: none;
+    position: fixed;
+    z-index: -1;
+    border-radius: 9999px;
+    content: "";
+}
+
+body::before {
+    left: -6rem;
+    bottom: -8rem;
+    height: 18rem;
+    width: 34rem;
+    background: rgba(34, 197, 94, 0.38);
+    filter: blur(14px);
+}
+
+body::after {
+    right: -7rem;
+    bottom: -9rem;
+    height: 20rem;
+    width: 36rem;
+    background: rgba(21, 128, 61, 0.28);
+    filter: blur(16px);
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+.soundle-page {
+    background:
+        radial-gradient(
+            circle at 7% 20%,
+            rgba(255, 255, 255, 0.45),
+            transparent 9rem
+        ),
+        radial-gradient(
+            circle at 94% 16%,
+            rgba(255, 255, 255, 0.38),
+            transparent 9rem
+        ),
+        radial-gradient(
+            circle at 18% 92%,
+            rgba(34, 197, 94, 0.32),
+            transparent 9rem
+        ),
+        radial-gradient(
+            circle at 84% 98%,
+            rgba(22, 163, 74, 0.24),
+            transparent 10rem
+        );
+}
+
+.soundle-logo {
+    color: #fff7b8;
+    text-shadow:
+        -3px -3px 0 #5b21b6,
+        3px -3px 0 #5b21b6,
+        -3px 3px 0 #5b21b6,
+        3px 3px 0 #5b21b6,
+        0 7px 0 #37137a,
+        0 12px 22px rgba(55, 19, 122, 0.35);
+}
+
+.wave-bars span {
+    display: block;
+    width: 3px;
+    min-height: 6px;
+    border-radius: 9999px;
+    animation: equalizer 0.9s ease-in-out infinite;
+}
+
+.screen-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(124, 58, 237, 0.35) transparent;
+}
+
+.screen-scroll::-webkit-scrollbar {
+    width: 5px;
+}
+
+.screen-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.screen-scroll::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: rgba(124, 58, 237, 0.35);
+}
+
+@keyframes equalizer {
+    0%,
+    100% {
+        transform: scaleY(0.72);
+    }
+
+    50% {
+        transform: scaleY(1.12);
+    }
+}

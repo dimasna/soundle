@@ -1,0 +1,30 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="320" y1="86" x2="320" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF786"/>
+      <stop offset="0.35" stop-color="#FFC32B"/>
+      <stop offset="1" stop-color="#E78314"/>
+    </linearGradient>
+    <linearGradient id="base" x1="320" y1="440" x2="320" y2="572" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B5B2D"/>
+      <stop offset="1" stop-color="#5A321D"/>
+    </linearGradient>
+    <filter id="shadow" x="76" y="56" width="488" height="548" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#8A4B00" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M165 150h-70c-12 0-22 10-22 22 0 94 56 166 141 181l18-52c-57-7-96-48-105-99h46l-8-52Z" fill="#FFBE2E"/>
+    <path d="M475 150h70c12 0 22 10 22 22 0 94-56 166-141 181l-18-52c57-7 96-48 105-99h-46l8-52Z" fill="#FFBE2E"/>
+    <path d="M162 116c0-21 17-38 38-38h240c21 0 38 17 38 38v100c0 98-62 181-148 198v60h-20v-60c-86-17-148-100-148-198V116Z" fill="url(#gold)"/>
+    <path d="M230 116h180v87c0 78-39 145-90 161-51-16-90-83-90-161v-87Z" fill="#FFE86B" opacity="0.38"/>
+    <path d="M320 153l31 64 71 10-51 50 12 70-63-33-63 33 12-70-51-50 71-10 31-64Z" fill="#FF9C1A" stroke="#D66F08" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="249" y="460" width="142" height="54" rx="18" fill="url(#base)"/>
+    <rect x="204" y="510" width="232" height="64" rx="20" fill="url(#base)"/>
+    <rect x="185" y="557" width="270" height="37" rx="18.5" fill="#3C2419" opacity="0.95"/>
+  </g>
+  <path d="M92 466c46-52 97-83 149-92-31 37-83 79-149 92Z" fill="#63C64D"/>
+  <path d="M548 466c-46-52-97-83-149-92 31 37 83 79 149 92Z" fill="#63C64D"/>
+  <path d="M128 423c31-25 63-41 96-48-18 25-50 44-96 48Z" fill="#7FDB58"/>
+  <path d="M512 423c-31-25-63-41-96-48 18 25 50 44 96 48Z" fill="#7FDB58"/>
+</svg>

@@ -1,0 +1,572 @@
+{
+  "packs": [
+    {
+      "id": "starter-sounds",
+      "title": "Starter Sounds",
+      "description": "Learn the basics with direct sounds and friendly voice clues.",
+      "theme": "Tutorial",
+      "color": "from-sky-500 to-cyan-400"
+    },
+    {
+      "id": "word-builders",
+      "title": "Word Builders",
+      "description": "Combine spoken parts and sound effects into compound words.",
+      "theme": "Compound Words",
+      "color": "from-violet-500 to-fuchsia-400"
+    },
+    {
+      "id": "places",
+      "title": "Places",
+      "description": "Identify locations from ambience, association sounds, and clues.",
+      "theme": "Places",
+      "color": "from-emerald-500 to-lime-400"
+    },
+    {
+      "id": "challenge-mix",
+      "title": "Challenge Mix",
+      "description": "A tougher mix of objects, actions, and multi-part audio clues.",
+      "theme": "Mixed",
+      "color": "from-amber-500 to-orange-400"
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "packId": "starter-sounds",
+      "answer": "DOG",
+      "category": "Animal",
+      "difficulty": "starter",
+      "hint": "A common pet that loves walks.",
+      "decoys": "CATL",
+      "clues": [
+        {
+          "id": "1-1",
+          "type": "sound-effect",
+          "prompt": "friendly dog barking twice, clean studio audio",
+          "audioUrl": "/sounds/generated/level-001/clue-1.mp3",
+          "durationSeconds": 3
+        },
+        {
+          "id": "1-2",
+          "type": "description",
+          "text": "This loyal pet often barks and loves to go for walks.",
+          "audioUrl": "/sounds/generated/level-001/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "packId": "starter-sounds",
+      "answer": "PHONE",
+      "category": "Object",
+      "difficulty": "starter",
+      "hint": "You use it to call someone.",
+      "decoys": "CALL",
+      "clues": [
+        {
+          "id": "2-1",
+          "type": "sound-effect",
+          "prompt": "smartphone ringtone, short clean ring",
+          "audioUrl": "/sounds/generated/level-002/clue-1.mp3",
+          "durationSeconds": 4
+        },
+        {
+          "id": "2-2",
+          "type": "description",
+          "text": "You use this device to call or message someone.",
+          "audioUrl": "/sounds/generated/level-002/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "packId": "starter-sounds",
+      "answer": "RAIN",
+      "category": "Nature",
+      "difficulty": "starter",
+      "hint": "Water falling from the sky.",
+      "decoys": "SKY",
+      "clues": [
+        {
+          "id": "3-1",
+          "type": "sound-effect",
+          "prompt": "gentle rain falling on leaves, clean ambience",
+          "audioUrl": "/sounds/generated/level-003/clue-1.mp3",
+          "durationSeconds": 4
+        },
+        {
+          "id": "3-2",
+          "type": "description",
+          "text": "This is water falling from clouds in the sky.",
+          "audioUrl": "/sounds/generated/level-003/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "packId": "starter-sounds",
+      "answer": "CLOCK",
+      "category": "Object",
+      "difficulty": "starter",
+      "hint": "It tells the time.",
+      "decoys": "TIME",
+      "clues": [
+        {
+          "id": "4-1",
+          "type": "sound-effect",
+          "prompt": "wall clock ticking steadily, close up",
+          "audioUrl": "/sounds/generated/level-004/clue-1.mp3",
+          "durationSeconds": 4
+        },
+        {
+          "id": "4-2",
+          "type": "description",
+          "text": "This object helps you know what time it is.",
+          "audioUrl": "/sounds/generated/level-004/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "packId": "starter-sounds",
+      "answer": "KEYBOARD",
+      "category": "Technology",
+      "difficulty": "easy",
+      "hint": "You use it to type on a computer.",
+      "decoys": "TYPE",
+      "clues": [
+        {
+          "id": "5-1",
+          "type": "description",
+          "text": "A small piece used to open a lock, or a single button you press.",
+          "audioUrl": "/sounds/generated/level-005/clue-1.mp3"
+        },
+        {
+          "id": "5-2",
+          "type": "description",
+          "text": "A flat panel or surface where many buttons can be arranged.",
+          "audioUrl": "/sounds/generated/level-005/clue-2.mp3"
+        },
+        {
+          "id": "5-3",
+          "type": "sound-effect",
+          "prompt": "computer keyboard typing quickly, clean close microphone",
+          "audioUrl": "/sounds/generated/level-005/clue-3.mp3",
+          "durationSeconds": 4
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "packId": "word-builders",
+      "answer": "RAINBOW",
+      "category": "Nature",
+      "difficulty": "easy",
+      "hint": "It appears in the sky after rain.",
+      "decoys": "SKY",
+      "clues": [
+        {
+          "id": "6-1",
+          "type": "sound-effect",
+          "prompt": "soft rainfall, clear outdoor ambience",
+          "audioUrl": "/sounds/generated/level-006/clue-1.mp3",
+          "durationSeconds": 3
+        },
+        {
+          "id": "6-2",
+          "type": "description",
+          "text": "A curved shape with two ends, like an arch.",
+          "audioUrl": "/sounds/generated/level-006/clue-2.mp3"
+        },
+        {
+          "id": "6-3",
+          "type": "description",
+          "text": "You can see this colorful arc in the sky after a storm.",
+          "audioUrl": "/sounds/generated/level-006/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "packId": "word-builders",
+      "answer": "FOOTBALL",
+      "category": "Sport",
+      "difficulty": "easy",
+      "hint": "A sport played with feet and a ball.",
+      "decoys": "KICK",
+      "clues": [
+        {
+          "id": "7-1",
+          "type": "description",
+          "text": "The body part at the bottom of your leg, used to stand and kick.",
+          "audioUrl": "/sounds/generated/level-007/clue-1.mp3"
+        },
+        {
+          "id": "7-2",
+          "type": "description",
+          "text": "A round object used in many sports and games.",
+          "audioUrl": "/sounds/generated/level-007/clue-2.mp3"
+        },
+        {
+          "id": "7-3",
+          "type": "association",
+          "prompt": "soccer ball being kicked and crowd cheering",
+          "audioUrl": "/sounds/generated/level-007/clue-3.mp3",
+          "durationSeconds": 4
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "packId": "word-builders",
+      "answer": "SUNFLOWER",
+      "category": "Nature",
+      "difficulty": "medium",
+      "hint": "A tall yellow flower that follows the sun.",
+      "decoys": "YARD",
+      "clues": [
+        {
+          "id": "8-1",
+          "type": "description",
+          "text": "The bright star that lights the daytime sky.",
+          "audioUrl": "/sounds/generated/level-008/clue-1.mp3"
+        },
+        {
+          "id": "8-2",
+          "type": "description",
+          "text": "A colorful plant bloom with petals.",
+          "audioUrl": "/sounds/generated/level-008/clue-2.mp3"
+        },
+        {
+          "id": "8-3",
+          "type": "description",
+          "text": "This is a tall yellow plant often turning toward daylight.",
+          "audioUrl": "/sounds/generated/level-008/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "packId": "word-builders",
+      "answer": "BOOKMARK",
+      "category": "Object",
+      "difficulty": "medium",
+      "hint": "It saves your place in a book.",
+      "decoys": "READ",
+      "clues": [
+        {
+          "id": "9-1",
+          "type": "sound-effect",
+          "prompt": "pages of a book turning softly",
+          "audioUrl": "/sounds/generated/level-009/clue-1.mp3",
+          "durationSeconds": 3
+        },
+        {
+          "id": "9-2",
+          "type": "description",
+          "text": "A sign, symbol, or trace that shows a specific place.",
+          "audioUrl": "/sounds/generated/level-009/clue-2.mp3"
+        },
+        {
+          "id": "9-3",
+          "type": "description",
+          "text": "This helps you remember where you stopped reading.",
+          "audioUrl": "/sounds/generated/level-009/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "packId": "word-builders",
+      "answer": "SNOWMAN",
+      "category": "Nature",
+      "difficulty": "medium",
+      "hint": "A figure built from snow.",
+      "decoys": "ICE",
+      "clues": [
+        {
+          "id": "10-1",
+          "type": "description",
+          "text": "Cold white flakes that fall during winter.",
+          "audioUrl": "/sounds/generated/level-010/clue-1.mp3"
+        },
+        {
+          "id": "10-2",
+          "type": "description",
+          "text": "An adult male person.",
+          "audioUrl": "/sounds/generated/level-010/clue-2.mp3"
+        },
+        {
+          "id": "10-3",
+          "type": "description",
+          "text": "Children build this outside during winter using packed white flakes.",
+          "audioUrl": "/sounds/generated/level-010/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "packId": "places",
+      "answer": "BEACH",
+      "category": "Place",
+      "difficulty": "easy",
+      "hint": "A sandy place beside the ocean.",
+      "decoys": "SAND",
+      "clues": [
+        {
+          "id": "11-1",
+          "type": "association",
+          "prompt": "ocean waves with distant seagulls on a sunny beach",
+          "audioUrl": "/sounds/generated/level-011/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "11-2",
+          "type": "description",
+          "text": "This sandy place is next to the ocean.",
+          "audioUrl": "/sounds/generated/level-011/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "packId": "places",
+      "answer": "SCHOOL",
+      "category": "Place",
+      "difficulty": "medium",
+      "hint": "A place where students learn.",
+      "decoys": "CLASS",
+      "clues": [
+        {
+          "id": "12-1",
+          "type": "association",
+          "prompt": "school bell ringing with children in hallway ambience",
+          "audioUrl": "/sounds/generated/level-012/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "12-2",
+          "type": "description",
+          "text": "Students go here to learn from teachers.",
+          "audioUrl": "/sounds/generated/level-012/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "packId": "places",
+      "answer": "AIRPORT",
+      "category": "Place",
+      "difficulty": "medium",
+      "hint": "Many journeys by plane begin here.",
+      "decoys": "GATE",
+      "clues": [
+        {
+          "id": "13-1",
+          "type": "association",
+          "prompt": "airplane taking off with airport terminal announcement ambience",
+          "audioUrl": "/sounds/generated/level-013/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "13-2",
+          "type": "description",
+          "text": "This is where people catch flights and board airplanes.",
+          "audioUrl": "/sounds/generated/level-013/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "packId": "places",
+      "answer": "FARM",
+      "category": "Place",
+      "difficulty": "medium",
+      "hint": "A place with crops and animals.",
+      "decoys": "BARN",
+      "clues": [
+        {
+          "id": "14-1",
+          "type": "association",
+          "prompt": "rooster crowing, cow mooing, and tractor in the distance",
+          "audioUrl": "/sounds/generated/level-014/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "14-2",
+          "type": "description",
+          "text": "This place often has crops, barns, tractors, and animals.",
+          "audioUrl": "/sounds/generated/level-014/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "packId": "places",
+      "answer": "HOSPITAL",
+      "category": "Place",
+      "difficulty": "hard",
+      "hint": "A place people go for medical care.",
+      "decoys": "CARE",
+      "clues": [
+        {
+          "id": "15-1",
+          "type": "association",
+          "prompt": "heartbeat monitor beeping and distant ambulance siren",
+          "audioUrl": "/sounds/generated/level-015/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "15-2",
+          "type": "description",
+          "text": "Doctors and nurses work here to care for patients.",
+          "audioUrl": "/sounds/generated/level-015/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "packId": "challenge-mix",
+      "answer": "CAMERA",
+      "category": "Object",
+      "difficulty": "medium",
+      "hint": "You use it to take pictures.",
+      "decoys": "PHOTO",
+      "clues": [
+        {
+          "id": "16-1",
+          "type": "sound-effect",
+          "prompt": "camera shutter clicking and autofocus beep",
+          "audioUrl": "/sounds/generated/level-016/clue-1.mp3",
+          "durationSeconds": 3
+        },
+        {
+          "id": "16-2",
+          "type": "description",
+          "text": "You use this device to take photos or videos.",
+          "audioUrl": "/sounds/generated/level-016/clue-2.mp3"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "packId": "challenge-mix",
+      "answer": "DOORBELL",
+      "category": "Object",
+      "difficulty": "medium",
+      "hint": "Visitors press it outside a home.",
+      "decoys": "RING",
+      "clues": [
+        {
+          "id": "17-1",
+          "type": "description",
+          "text": "A moving panel at the entrance to a room or house.",
+          "audioUrl": "/sounds/generated/level-017/clue-1.mp3"
+        },
+        {
+          "id": "17-2",
+          "type": "description",
+          "text": "A metal chime that rings when struck.",
+          "audioUrl": "/sounds/generated/level-017/clue-2.mp3"
+        },
+        {
+          "id": "17-3",
+          "type": "sound-effect",
+          "prompt": "classic doorbell chime ringing once",
+          "audioUrl": "/sounds/generated/level-017/clue-3.mp3",
+          "durationSeconds": 3
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "packId": "challenge-mix",
+      "answer": "WATERFALL",
+      "category": "Nature",
+      "difficulty": "hard",
+      "hint": "Water dropping from a high place.",
+      "decoys": "RIVER",
+      "clues": [
+        {
+          "id": "18-1",
+          "type": "sound-effect",
+          "prompt": "powerful waterfall rushing water in nature",
+          "audioUrl": "/sounds/generated/level-018/clue-1.mp3",
+          "durationSeconds": 5
+        },
+        {
+          "id": "18-2",
+          "type": "description",
+          "text": "The clear liquid you drink every day.",
+          "audioUrl": "/sounds/generated/level-018/clue-2.mp3"
+        },
+        {
+          "id": "18-3",
+          "type": "description",
+          "text": "A downward drop from a high place.",
+          "audioUrl": "/sounds/generated/level-018/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "packId": "challenge-mix",
+      "answer": "TOOTHBRUSH",
+      "category": "Object",
+      "difficulty": "hard",
+      "hint": "You use it to clean your teeth.",
+      "decoys": "PASTE",
+      "clues": [
+        {
+          "id": "19-1",
+          "type": "sound-effect",
+          "prompt": "brushing teeth with toothbrush close microphone",
+          "audioUrl": "/sounds/generated/level-019/clue-1.mp3",
+          "durationSeconds": 4
+        },
+        {
+          "id": "19-2",
+          "type": "description",
+          "text": "One of the hard white pieces in your mouth.",
+          "audioUrl": "/sounds/generated/level-019/clue-2.mp3"
+        },
+        {
+          "id": "19-3",
+          "type": "description",
+          "text": "A handheld tool with bristles for scrubbing.",
+          "audioUrl": "/sounds/generated/level-019/clue-3.mp3"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "packId": "challenge-mix",
+      "answer": "FIREWORK",
+      "category": "Event",
+      "difficulty": "hard",
+      "hint": "A bright explosion in the sky during celebrations.",
+      "decoys": "BOOM",
+      "clues": [
+        {
+          "id": "20-1",
+          "type": "description",
+          "text": "Hot flames and crackling heat.",
+          "audioUrl": "/sounds/generated/level-020/clue-1.mp3"
+        },
+        {
+          "id": "20-2",
+          "type": "description",
+          "text": "An action you do to complete a job.",
+          "audioUrl": "/sounds/generated/level-020/clue-2.mp3"
+        },
+        {
+          "id": "20-3",
+          "type": "sound-effect",
+          "prompt": "fireworks exploding in the night sky with crowd cheering",
+          "audioUrl": "/sounds/generated/level-020/clue-3.mp3",
+          "durationSeconds": 5
+        }
+      ]
+    }
+  ]
+}

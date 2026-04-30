@@ -1,0 +1,48 @@
+<svg width="900" height="560" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="450" y1="0" x2="450" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CE6FF"/>
+      <stop offset="0.55" stop-color="#BDF7FF"/>
+      <stop offset="1" stop-color="#EFFFF8"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="450" y1="255" x2="450" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8F04F"/>
+      <stop offset="1" stop-color="#35B94B"/>
+    </linearGradient>
+    <filter id="soft" x="0" y="0" width="900" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#2F7D2F" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="900" height="560" rx="46" fill="url(#sky)"/>
+  <circle cx="716" cy="112" r="55" fill="#FFF280" opacity="0.9"/>
+  <g fill="white" opacity="0.9">
+    <ellipse cx="158" cy="116" rx="72" ry="33"/>
+    <circle cx="111" cy="101" r="38"/>
+    <circle cx="177" cy="89" r="45"/>
+    <ellipse cx="490" cy="96" rx="66" ry="28"/>
+    <circle cx="452" cy="86" r="31"/>
+    <circle cx="516" cy="76" r="38"/>
+  </g>
+  <path d="M0 326C117 245 263 224 392 299c129 75 247 22 346-37 64-38 116-50 162-48v346H0V326Z" fill="#78D954"/>
+  <path d="M0 384c162-89 331-88 504-12 152 66 283 38 396-45v233H0V384Z" fill="url(#hill)"/>
+  <path d="M360 560c-12-113 31-185 128-238 53-29 95-70 112-122 10-31 58-21 50 13-18 78-86 133-152 169-70 38-100 90-83 178h-55Z" fill="#FFE899"/>
+  <path d="M378 560c-5-101 36-155 120-200 58-31 99-72 117-133" stroke="#F6C75F" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  <g filter="url(#soft)">
+    <rect x="105" y="255" width="36" height="92" rx="18" fill="#7A4E2F"/>
+    <circle cx="123" cy="238" r="60" fill="#54C73D"/>
+    <circle cx="89" cy="251" r="37" fill="#83DD43"/>
+    <circle cx="161" cy="262" r="42" fill="#3DBA38"/>
+    <rect x="724" y="251" width="34" height="95" rx="17" fill="#7A4E2F"/>
+    <circle cx="741" cy="227" r="68" fill="#5ECD3F"/>
+    <circle cx="700" cy="251" r="42" fill="#84DD46"/>
+    <circle cx="783" cy="262" r="46" fill="#3DBB3A"/>
+  </g>
+  <g>
+    <circle cx="122" cy="466" r="11" fill="#FF8BD1"/>
+    <circle cx="158" cy="492" r="8" fill="#FFE16A"/>
+    <circle cx="786" cy="455" r="10" fill="#FF8BD1"/>
+    <circle cx="826" cy="488" r="8" fill="#FFE16A"/>
+    <circle cx="248" cy="433" r="9" fill="#B06DFF"/>
+    <circle cx="649" cy="423" r="8" fill="#22C7FF"/>
+  </g>
+</svg>
